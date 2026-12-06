@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+
+bank-audit.dat
+bank-audit.dat.lock
+.bank-audit-*.tmp
